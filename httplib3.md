@@ -1,9 +1,26 @@
-#### What's this?
+## Overview
 
-There are two goals for this project:
+The following are the goals of this project:
 
-#### Determine the viability of working on stdlib packages using a decentralized, out of band workflow
+* Determine the viability of working on stdlib packages using a decentralized, out of band workflow
+* Give the stdlib http package the love it badly needs
+* (Stretch) Make new features backwards compatible
 
-##### Why is out of band important?
+## Why is out of band important?
 
-#### Give the stdlib http package the love it badly needs
+* CPython is released infrequently. This means that bugs, security patches and features can take a while to get your hands on. By working out of band with CPython releases, bug fixes, security patches and features can be made available much earlier than otherwise possible.
+* While working directly in the standard library is definitely possible, there's much more red tape to get changes in than one might like.
+
+## Why is a decentralized workflow important?
+
+### Issue tracking
+
+If you've spent time in the tracker (especially with http-related issues), you'll find that it can be a headache to navigate. There are a few reasons for this, but aren't really worthwhile getting into here. By decoupling the http package from the rest of the standard library (for development purposes), it is implicitly sandboxed from other packages. Issues raised here are specific to this library.
+
+### Approachability
+
+Contributing to Python's standard library can be intimidating. By narrowing the outward facing focus of a particular project you inherently make it more approachable: The surface area is much less and as such, new users will have a much less difficult time navigating the source code, the documentation as well as the issue tracker.
+
+Also, git/Github are much more commonly used than of hg, Roundup and Rietveld.
+
+## What's the relationship to the standard library?
