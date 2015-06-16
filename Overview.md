@@ -1,5 +1,3 @@
-## Overview
-
 The following are the goals of this project:
 
 * Determine the viability of working on stdlib packages using a decentralized, out of band workflow
