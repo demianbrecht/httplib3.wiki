@@ -29,6 +29,8 @@ The other goals are much more important in establishing new workflows for prospe
 
 ## What's the relationship to the standard library?
 
+Feature, but fix and security-related work done in this repo will be contributed back upstream (workflow TBD)
+
 ## Why not just use requests?
 
 requests is a great library. However, as it stands, it will not be integrated into the standard library.
