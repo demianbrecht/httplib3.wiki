@@ -23,4 +23,12 @@ Contributing to Python's standard library can be intimidating. By narrowing the 
 
 Also, git/Github are much more commonly used than of hg, Roundup and Rietveld.
 
+### Why is backwards compatibility a stretch goal?
+
+The other goals are much more important in establishing new workflows for prospective contributors as well as potentially defining new workflows for standard library developers (potentially cross Python implementations). Python 2.7 also hits EOL in 2020.
+
 ## What's the relationship to the standard library?
+
+## Why not just use requests?
+
+requests is a great library. However, as it stands, it will not be integrated into the standard library.
